@@ -83,3 +83,4 @@ FROM Servicios s
 JOIN ServiciosCiudades sc ON s.id = sc.idServicio
 JOIN Ciudades c ON sc.idCiudad = c.id
 WHERE c.Nombre = 'Ciudad de México';
+[proyecto_backend.pdf](https://github.com/user-attachments/files/19823264/proyecto_backend.pdf)
